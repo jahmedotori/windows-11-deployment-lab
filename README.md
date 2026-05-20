@@ -24,7 +24,7 @@ Unlike standard installations that trigger a network connection loop during the 
 ### 2. Guest Tools Optimization
 To bridge the host-to-guest system interface and unlock full system performance, the SPICE Guest Tools driver package was manually deployed post-boot. This finalized the optimization of virtual Ethernet controllers, audio devices, and dynamic resolution display scaling modules.
 
-![SPICE Guest Tools Installation](images/win_install_02_spice_drivers.png)
+![SPICE Guest Tools Installation](images/win_install_02_file_extraction.png)
 
 ---
 
