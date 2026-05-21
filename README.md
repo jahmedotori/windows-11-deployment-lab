@@ -1,4 +1,4 @@
-# Enterprise Windows 11 Enterprise (ARM64) Hypervisor Deployment Lab
+# Windows 11 Enterprise (ARM64) Hypervisor Deployment Lab
 
 ## Project Overview
 This lab documents the engineering deployment, optimization, and validation of a native ARM64 Windows 11 Enterprise virtual workstation on an Apple Silicon M2 environment via the UTM hypervisor. The objective of this lab is to establish a secure, localized client system environment to facilitate enterprise desktop support simulations, local group policy adjustments, and cross-platform network security testing alongside existing Linux assets.
